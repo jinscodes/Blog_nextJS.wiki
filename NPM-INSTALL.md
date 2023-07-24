@@ -1,0 +1,4 @@
+- Swiper 
+  -> react-multi-carousel (Ellie's recommendation)
+- react-copy-to-clipboard
+- sass
